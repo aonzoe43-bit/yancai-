@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>晏采創作｜製作人魏嘉伶</title>
+<meta name="description" content="晏采創作，製作人魏嘉伶。紀實節目統籌、國際協拍、品牌故事企劃。讓想法成為影像，讓影像成為記憶。">
+<style>
+:root{
+  --bg:#faf6ee; --ink:#23211d; --muted:#8a8378; --line:#e3dccb;
+  --yellow:#e8c476; --coral:#c96f52;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.9;font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:880px;margin:0 auto;padding:0 28px}
+.eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted)}
+.rule{width:36px;height:1px;background:var(--yellow);margin:22px 0}
+header{padding:34px 0 0}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.nav img{height:44px;width:auto}
+.nav nav{display:flex;gap:30px;font-size:13px;letter-spacing:.14em;color:var(--muted)}
+.nav nav a{padding-bottom:3px;border-bottom:1px solid transparent;transition:color .3s,border-color .3s}
+.nav nav a:hover{color:var(--ink);border-color:var(--coral)}
+.hero{padding:110px 0 90px}
+.hero h1{font-family:var(--serif);font-size:clamp(34px,5.4vw,54px);font-weight:600;line-height:1.45;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.hero p{margin-top:30px;max-width:560px;color:#55504a}
+.hero figure{margin-top:64px}
+.hero figure img{width:100%;max-height:460px;object-fit:cover;display:block}
+figcaption{font-size:12px;color:var(--muted);letter-spacing:.12em;margin-top:12px}
+section{padding:84px 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:14px}
+.sec-no{font-size:11px;letter-spacing:.3em;color:var(--coral)}
+.sec-title{font-family:var(--serif);font-size:28px;font-weight:600;letter-spacing:.04em}
+.sec-sub{color:var(--muted);font-size:14px;margin-bottom:44px}
+.work{display:grid;grid-template-columns:150px 1fr;gap:30px;padding:28px 0;border-top:1px solid var(--line);align-items:start}
+.work:first-of-type{border-top:none}
+.work .thumb img{width:150px;height:96px;object-fit:cover;display:block;filter:saturate(.92)}
+.work h3{font-family:var(--serif);font-size:21px;font-weight:600;line-height:1.5}
+.work h3 a{border-bottom:1px solid transparent;transition:border-color .3s}
+.work h3 a:hover{border-color:var(--coral)}
+.work .meta{font-size:12px;letter-spacing:.16em;color:var(--muted);margin:6px 0 8px}
+.work .meta .role{color:var(--coral)}
+.work p{font-size:14.5px;color:#55504a;max-width:560px}
+.intl-row{display:grid;grid-template-columns:64px 1fr auto;gap:24px;padding:24px 0;border-top:1px solid var(--line);align-items:baseline}
+.intl-row:first-of-type{border-top:none}
+.intl-row .yr{font-size:13px;color:var(--muted);letter-spacing:.1em}
+.intl-row h3{font-family:var(--serif);font-size:20px;font-weight:600}
+.intl-row .en{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--muted);margin-left:10px}
+.intl-row p{font-size:14px;color:#55504a;margin-top:4px}
+.intl-row .role{font-size:12px;letter-spacing:.16em;color:var(--coral);white-space:nowrap}
+.now p{max-width:600px;color:#55504a}
+.now a.link{border-bottom:1px solid var(--yellow);padding-bottom:2px;transition:border-color .3s}
+.now a.link:hover{border-color:var(--coral)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:44px}
+.svc .no{font-size:11px;letter-spacing:.3em;color:var(--muted)}
+.svc h3{font-family:var(--serif);font-size:20px;font-weight:600;margin:14px 0 4px}
+.svc .en{font-size:12px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.svc p{font-size:14px;color:#55504a;margin-top:14px}
+.producer{display:grid;grid-template-columns:360px 1fr;gap:56px;align-items:start}
+.producer img{width:100%;max-width:360px;display:block}
+.producer p{color:#55504a;margin-bottom:18px}
+.producer p strong{color:var(--ink);font-weight:500}
+.contact-list{margin-top:10px}
+.contact-list a{display:flex;justify-content:space-between;padding:20px 0;border-top:1px solid var(--line);font-size:15px;transition:color .3s}
+.contact-list a:hover{color:var(--coral)}
+.contact-list .k{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);padding-top:5px}
+footer{padding:56px 0 72px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:12px;letter-spacing:.14em;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:720px){
+  .nav nav{display:none}
+  .hero{padding:72px 0 64px}
+  .work{grid-template-columns:104px 1fr;gap:20px}
+  .work .thumb img{width:104px;height:72px}
+  .intl-row{grid-template-columns:52px 1fr}
+  .intl-row .role{grid-column:2}
+  .svc-grid{grid-template-columns:1fr;gap:36px}
+  .producer{grid-template-columns:1fr;gap:36px}
+  footer{flex-direction:column;gap:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="nav">
+    <img src="assets/yancai-logo-blue.png" alt="晏采創作">
+    <nav>
+      <a href="#works">精選作品</a>
+      <a href="#intl">國際合製</a>
+      <a href="#services">製作服務</a>
+      <a href="#contact">聯絡</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <p class="eyebrow">Yan Cai Creation</p>
+  <div class="rule"></div>
+  <h1>讓想法成為影像，<br>讓影像成為<em>記憶</em>。</h1>
+  <p>製作人魏嘉伶，1998 年投入影像製作。晏采創作以我為核心，依每個專案組團隊——紀實節目、國際合製，與那些值得被好好看見的故事。</p>
+  <figure>
+    <img src="assets/images/field-notes/generated/486119481_24009163818670614_2556397214599039732_n-2f4999368b-1440.jpg" alt="拍攝現場紀錄">
+    <figcaption>拍攝現場</figcaption>
+  </figure>
+</div>
+
+<section id="works">
+  <div class="sec-head"><span class="sec-no">01</span><h2 class="sec-title">精選作品</h2></div>
+  <p class="sec-sub">近年擔任製作統籌的節目。</p>
+
+  <article class="work reveal">
+    <div class="thumb"><img src="assets/works/Qn1hXw_ofns.jpg" alt="Whirlwind Trip"></div>
+    <div>
+      <h3><a href="https://www.youtube.com/watch?v=Qn1hXw_ofns" target="_blank" rel="noopener">Whirlwind Trip</a></h3>
+      <p class="meta">TaiwanPlus・第一、二季　<span class="role">製作人</span></p>
+      <p>24 小時快閃一座城市，帶世界看見台灣的日常與風景。</p>
+    </div>
+  </article>
+
+  <article class="work reveal">
+    <div class="thumb"><img src="assets/images/field-notes/generated/487214242_24015847758002220_2857528991545784321_n-2c42e7bd99-960.jpg" alt="拍攝現場紀錄"></div>
+    <div>
+      <h3><a href="https://www.youtube.com/watch?list=PLN4VtJIIB-2RzHrGVEDgXmXFoDZxO4Xmk&amp;v=lJPzDvdgmc8" target="_blank" rel="noopener">WAWA哇！</a></h3>
+      <p class="meta">小公視　<span class="role">節目製作人</span></p>
+      <p>幼兒戶外紀實節目，陪小小孩用手用腳，探索這個還很新鮮的世界。</p>
+    </div>
+  </article>
+
+  <article class="work reveal">
+    <div class="thumb"><img src="assets/images/field-notes/generated/487863061_24038427932410869_1742564592670975286_n-034508a9da-960.jpg" alt="拍攝現場紀錄"></div>
+    <div>
+      <h3><a href="https://www.youtube.com/watch?t=1723s&amp;v=-Li26z5pjQY" target="_blank" rel="noopener">老同學，我就問!!</a></h3>
+      <p class="meta">原住民族電視台・第一至三季　<span class="role">專案製作統籌</span></p>
+      <p>走進部落文化健康站，記錄長者與年輕世代相遇的笑聲與智慧。</p>
+    </div>
+  </article>
+
+  <article class="work reveal">
+    <div class="thumb"><img src="assets/images/field-notes/generated/474784839_9874202705926629_2384216433135758582_n-889557584d-960.jpg" alt="拍攝現場紀錄"></div>
+    <div>
+      <h3>台灣好勁</h3>
+      <p class="meta">TaiwanPlus　<span class="role">國際合製</span></p>
+      <p>TaiwanPlus 國際合製節目，把台灣的故事說給世界聽。</p>
+    </div>
+  </article>
+
+  <article class="work reveal">
+    <div class="thumb"><img src="assets/images/field-notes/generated/486119481_24009163818670614_2556397214599039732_n-2f4999368b-960.jpg" alt="拍攝現場紀錄"></div>
+    <div>
+      <h3>收成ê彼一工</h3>
+      <p class="meta">公視臺語台　<span class="role">參與製作</span></p>
+      <p>走訪各地產業，與在地小孩一起體驗收成的樂趣，用臺語記錄土地的日常。</p>
+    </div>
+  </article>
+</section>
+
+<section id="intl">
+  <div class="sec-head"><span class="sec-no">02</span><h2 class="sec-title">國際合製</h2></div>
+  <p class="sec-sub">與國際公共媒體共同製作的紀錄片，從台灣出發，抵達世界。</p>
+
+  <div class="intl-row reveal">
+    <span class="yr">2026</span>
+    <div>
+      <h3>重返月球：太空新世紀<span class="en">Destination Moon: The New Space Age</span></h3>
+      <p>公視與法國 France TV、ZED 共同製作，集結 NHK、ZDF 等多國公共媒體。以 NASA 阿提米絲登月計畫為主軸，台灣中央大學科研成果入選核心敘事，已於 AMC、SVT、SRF、ZDF 等國際頻道播出。</p>
+    </div>
+    <span class="role">執行製作（尾聲加入）</span>
+  </div>
+
+  <div class="intl-row reveal">
+    <span class="yr">2014</span>
+    <div>
+      <h3>蜂狂<span class="en">Toxic Bees</span></h3>
+      <p>與艾美獎、皮博迪獎導演鄉有人（Al Go）合作，台灣首支蜜蜂紀錄片。BBC Asia 購買全亞洲播放，國際影展逾 10 個獎項與入圍。</p>
+    </div>
+    <span class="role">專案執行</span>
+  </div>
+
+  <div class="intl-row reveal">
+    <span class="yr">2015</span>
+    <div>
+      <h3>稻田裡的音符<span class="en">The Island of 1000 Violins</span></h3>
+      <p>公共電視與 ARTE France 聯合製作，記錄台灣土地與音樂交織的故事。</p>
+    </div>
+    <span class="role">專案執行</span>
+  </div>
+
+  <div class="intl-row reveal">
+    <span class="yr">2014</span>
+    <div>
+      <h3>飛虎傳奇<span class="en">The Flying Tigers</span></h3>
+      <p>公共電視、北京大陸橋文化傳媒、上海紀實頻道聯合製作，BBC 導演 Steven Seidenberg 執導，拍攝地遍及雲南、印度、美國與台灣。</p>
+    </div>
+    <span class="role">專案執行</span>
+  </div>
+
+  <div class="intl-row reveal">
+    <span class="yr">2013</span>
+    <div>
+      <h3>戀戀我的家</h3>
+      <p>法國導演亞尼克（Yannick Charles）耗時兩年空拍澎湖，於法國第三電視台播出，台灣播出完整 30 分鐘版。</p>
+    </div>
+    <span class="role">專案執行</span>
+  </div>
+</section>
+
+<section class="now">
+  <div class="sec-head"><span class="sec-no">03</span><h2 class="sec-title">進行中</h2></div>
+  <p class="sec-sub">Solo Taiwan《100小店》</p>
+  <p>從台中出發，走訪台灣的小店、職人、老車與一人創業的故事。每一篇都是實地採訪，記錄每一個日常裡，台灣的模樣。<br><a class="link" href="https://solotaiwan.tw" target="_blank" rel="noopener">solotaiwan.tw</a></p>
+</section>
+
+<section id="services">
+  <div class="sec-head"><span class="sec-no">04</span><h2 class="sec-title">製作服務</h2></div>
+  <p class="sec-sub">製作人為主，依專案組團隊。導演、攝影、剪輯都是長期配合的夥伴。</p>
+  <div class="svc-grid">
+    <div class="svc reveal">
+      <span class="no">No. 1</span>
+      <h3>紀實節目統籌</h3>
+      <p class="en">Documentary &amp; Series</p>
+      <p>從企劃、田野調查到製作統籌，陪紀實節目與系列內容從一個念頭走到播出。</p>
+    </div>
+    <div class="svc reveal">
+      <span class="no">No. 2</span>
+      <h3>國際協拍</h3>
+      <p class="en">Local Producer / Fixer</p>
+      <p>國際團隊來台拍攝的在地製作夥伴：研究、場勘、許可、組隊與現場執行，熟悉公共媒體的合製流程。</p>
+    </div>
+    <div class="svc reveal">
+      <span class="no">No. 3</span>
+      <h3>品牌故事企劃</h3>
+      <p class="en">Brand Stories</p>
+      <p>用紀實的方法說品牌的故事，不喊口號，讓人記得住。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-no">05</span><h2 class="sec-title">製作人</h2></div>
+  <p class="sec-sub">魏嘉伶</p>
+  <div class="producer">
+    <img src="assets/wei-jialing-now.png" alt="魏嘉伶">
+    <div>
+      <p><strong>1998 年投入影像製作</strong>，28+ 年橫跨節目、紀實與國際合製。曾任公視國際暨策略發展相關工作，熟悉公共媒體的製作與合製流程。</p>
+      <p><strong>2021 年成立晏采創作</strong>，以製作人為核心，依每個專案的需要組團隊。第 59 屆金鐘獎相關入圍作品製作團隊。</p>
+      <p>現在一邊接案，一邊進行 Solo Taiwan《100小店》——替別人說了二十多年故事，也用自己的方式，慢慢說台灣的故事。</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="sec-head"><span class="sec-no">06</span><h2 class="sec-title">聯絡</h2></div>
+  <p class="sec-sub">有想說的故事，歡迎來信聊聊。</p>
+  <div class="contact-list">
+    <a href="mailto:yancaistudio@gmail.com"><span class="k">Email</span><span>yancaistudio@gmail.com</span></a>
+    <a href="https://line.me/R/ti/p/@934cqugo" target="_blank" rel="noopener"><span class="k">LINE</span><span>@934cqugo</span></a>
+    <a href="https://www.facebook.com/angi.yancai" target="_blank" rel="noopener"><span class="k">Facebook</span><span>晏采創作</span></a>
+    <a href="https://www.youtube.com/@yancai315" target="_blank" rel="noopener"><span class="k">YouTube</span><span>@yancai315</span></a>
+  </div>
+</section>
+
+<footer>
+  <span>晏采創作有限公司 YAN CAI CREATION</span>
+  <span>台中，台灣</span>
+</footer>
+</div>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(e){e.classList.add('in')});return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+    });
+  },{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
