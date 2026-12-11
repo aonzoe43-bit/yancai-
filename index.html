@@ -52,7 +52,7 @@ header{position:fixed;inset:0 0 auto;z-index:50;background:linear-gradient(180de
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;isolation:isolate}
 .hero-bg{position:absolute;inset:0;z-index:-2}
 .hero-bg{overflow:hidden}
-.hero-bg img{height:100%;object-fit:cover;object-position:72% 38%;filter:saturate(.85) contrast(1.05) brightness(.94);transform:scale(1.02);animation:kenburns 26s ease-in-out infinite alternate;will-change:transform}
+.hero-bg img{height:100%;object-fit:cover;object-position:68% 42%;filter:saturate(.72) contrast(1.08) brightness(.72);transform:scale(1.02);animation:kenburns 26s ease-in-out infinite alternate;will-change:transform}
 @keyframes kenburns{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.16) translate(-1.6%,-2.2%)}}
 .hero:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 90% 75% at 50% 42%,transparent 52%,rgba(5,7,6,.55) 100%),linear-gradient(90deg,rgba(12,15,14,.9) 0%,rgba(12,15,14,.6) 44%,rgba(12,15,14,.06) 74%),linear-gradient(0deg,rgba(12,15,14,.96) 0%,rgba(12,15,14,0) 46%),linear-gradient(180deg,rgba(12,15,14,.5) 0%,transparent 26%)}
 .hero-inner{padding:170px 0 64px;width:min(var(--max),calc(100% - 56px));margin:auto}
@@ -80,7 +80,7 @@ section[id]{scroll-margin-top:84px}
 .sec-head p{color:var(--muted);margin:0;max-width:32em;justify-self:end}
 .statement{background:var(--bg2);border-block:1px solid var(--line)}
 .statement-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:72px;align-items:center}
-.statement-photo img{aspect-ratio:3/4;object-fit:cover;object-position:center 30%;filter:saturate(.9)}
+.statement-photo{max-width:420px;width:100%}.statement-photo img{aspect-ratio:3/4;object-fit:cover;object-position:center 30%;filter:saturate(.9)}
 .statement-photo figcaption{margin-top:14px;font-size:.8rem;color:var(--faint);letter-spacing:.14em}
 .statement blockquote{margin:0 0 30px;font-family:"Noto Serif TC",serif;font-size:clamp(1.6rem,2.9vw,2.5rem);line-height:1.6;font-weight:700}
 .statement blockquote span{color:var(--accent)}
@@ -170,7 +170,7 @@ section{padding:88px 0}
 @media(max-width:560px){
 .wrap,.hero-inner{width:calc(100% - 40px)}
 .hero-inner{padding-top:140px}
-.hero-bg img{object-position:64% 30%}
+.hero-bg img{object-position:62% 42%}
 .hero-meta div{padding-right:22px;margin-right:22px}
 .work-body{padding:26px}
 .mobile-line{display:grid;place-items:center;position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:#06c755;color:#fff;font-weight:900;font-size:.8rem;box-shadow:0 14px 34px rgba(0,0,0,.45)}
@@ -192,7 +192,7 @@ section{padding:88px 0}
 </header>
 <main id="top">
 <section class="hero" style="padding:0">
-<div class="hero-bg"><img src="assets/wei-jialing-field-v3.png" alt="製作人魏嘉伶在台灣海岸現場拿著相機工作" fetchpriority="high" width="1254" height="1254"></div>
+<div class="hero-bg"><img src="assets/hero-production-monitor-v2.jpg" alt="晏采創作標誌與攝影器材" fetchpriority="high" width="1920" height="1080"></div>
 <div class="scroll-hint" aria-hidden="true">SCROLL<i></i></div>
 <div class="hero-inner">
 <p class="kicker">Producer · Wei Chia-Ling · Since 1998</p>
