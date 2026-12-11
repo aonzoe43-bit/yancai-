@@ -109,6 +109,11 @@ section[id]{scroll-margin-top:84px}
 .work-link{display:inline-flex;align-items:center;gap:10px;margin-top:20px;font-weight:700;font-size:.92rem;color:var(--gold)}
 .work-link i{width:52px;height:52px;font-size:.95rem;border:1px solid rgba(242,237,227,.5);border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:.8rem;transition:.25s}
 a.work-card:hover .work-link i{background:var(--accent);border-color:var(--accent);color:#fff;transform:scale(1.08)}
+.coprod{background:var(--bg2);border-block:1px solid var(--line)}
+.coprod-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.coprod-grid .work-card{min-height:520px}
+.work-card h3 small{display:block;font-family:inherit;font-size:.42em;font-weight:700;letter-spacing:.14em;color:var(--gold);margin-top:8px;text-transform:uppercase}
+@media(max-width:960px){.coprod-grid{grid-template-columns:1fr}.coprod-grid .work-card{min-height:400px}}
 .works-foot{margin-top:36px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;color:var(--muted)}
 .now{position:relative;isolation:isolate;padding:0}
 .now-bg{position:absolute;inset:0;z-index:-2}
@@ -185,7 +190,7 @@ section{padding:88px 0}
 <div class="wrap nav">
 <a class="brand" href="#top" aria-label="晏采創作首頁"><img src="assets/yancai-logo-blue.png" alt="晏采創作 Logo"><span>晏采創作<small>YAN CAI CREATION</small></span></a>
 <nav class="nav-links" aria-label="主要導覽">
-<a href="#works">作品</a><a href="#now">進行中</a><a href="#services">服務</a><a href="#experience">經歷</a><a href="production-services-taiwan/">English</a>
+<a href="#works">作品</a><a href="#coproductions">國際合製</a><a href="#now">進行中</a><a href="#services">服務</a><a href="#experience">經歷</a><a href="production-services-taiwan/">English</a>
 <a class="nav-cta" href="#contact">開始合作 →</a>
 </nav>
 </div>
@@ -205,6 +210,7 @@ section{padding:88px 0}
 <div><b>1998</b><span>投入影像製作</span></div>
 <div><b>2021</b><span>成立晏采創作</span></div>
 <div><b>6+</b><span>系列節目製作統籌</span></div>
+<div><b>4 部</b><span>國際合製・專案執行</span></div>
 </div>
 </div>
 </section>
@@ -254,6 +260,32 @@ section{padding:88px 0}
 <div class="works-foot"><span>第59屆金鐘獎相關入圍作品製作團隊</span><a class="btn btn-ghost" href="https://www.youtube.com/@yancai315" target="_blank" rel="noopener">前往晏采 YouTube 頻道 →</a></div>
 </div>
 </section>
+<section class="coprod" id="coproductions">
+<div class="wrap">
+<div class="sec-head">
+<div><span class="eyebrow">International Co-productions</span><h2>國際合製</h2></div>
+<p>在晏采之前，我在公共電視參與多部國際合製紀錄片，擔任專案執行。與 ARTE、BBC 等國際團隊合作的經驗，是我今天做國際協拍的底氣。</p>
+</div>
+<div class="coprod-grid">
+<article class="work-card">
+<img src="assets/images/field-notes/generated/486119481_24009163818670614_2556397214599039732_n-2f4999368b-1440.jpg" alt="拍攝現場紀錄" loading="lazy">
+<div class="work-body"><div class="work-tags"><span>公共電視</span><span>BBC Asia</span><span class="role">專案執行</span></div>
+<h3>蜂狂<small>Toxic Bees · 2014</small></h3><p>公視國際合製，與艾美獎、皮博迪獎導演鄉有人（Al Go）合作，台灣首支蜜蜂紀錄片；BBC Asia 購買全亞洲播放，國際影展逾 10 個獎項與入圍。</p></div></article>
+<article class="work-card">
+<img src="assets/images/field-notes/generated/487214242_24015847758002220_2857528991545784321_n-2c42e7bd99-1440.jpg" alt="拍攝現場紀錄" loading="lazy">
+<div class="work-body"><div class="work-tags"><span>公共電視</span><span>ARTE France</span><span class="role">專案執行</span></div>
+<h3>稻田裡的音符<small>The Island of 1000 Violins · 2015</small></h3><p>公共電視與 ARTE France 聯合製作。</p></div></article>
+<article class="work-card">
+<img src="assets/images/field-notes/generated/487863061_24038427932410869_1742564592670975286_n-034508a9da-1440.jpg" alt="拍攝現場紀錄" loading="lazy">
+<div class="work-body"><div class="work-tags"><span>公共電視</span><span>北京大陸橋文化傳媒</span><span>上海紀實頻道</span><span class="role">專案執行</span></div>
+<h3>飛虎傳奇<small>The Flying Tigers · 2014</small></h3><p>公共電視、北京大陸橋文化傳媒、上海紀實頻道聯合製作，BBC 導演 Steven Seidenberg 執導，拍攝地遍及雲南、印度、美國與台灣。</p></div></article>
+<article class="work-card">
+<img src="assets/images/field-notes/generated/488073749_24042491205337875_1892062184514788423_n-6232cf6170-1440.jpg" alt="拍攝現場紀錄" loading="lazy">
+<div class="work-body"><div class="work-tags"><span>公共電視</span><span>法國第三電視台</span><span class="role">專案執行</span></div>
+<h3>戀戀我的家<small>2013</small></h3><p>法國導演亞尼克（Yannick Charles）空拍澎湖，法國第三電視台播出。</p></div></article>
+</div>
+</div>
+</section>
 <section class="now" id="now">
 <div class="now-bg"><img src="assets/images/field-notes/generated/649834376_27007611788825787_328881441032433163_n-4d8f9bc611-1440.jpg" alt="小店採訪拍攝現場紀錄" loading="lazy"></div>
 <div class="wrap now-inner">
@@ -287,7 +319,7 @@ section{padding:88px 0}
 <div class="timeline">
 <div class="tl-row"><div class="tl-year">1998</div><h3>投入影像製作</h3><p>自 1998 年起從事電視節目與紀實影像製作，累積 28+ 年經驗。</p></div>
 <div class="tl-row"><div class="tl-year">公共媒體</div><h3>公視・小公視・原視</h3><p>小公視《WAWA哇！》節目製作人；參與公視臺語台《收成ê彼一工》；原住民族電視台《老同學，我就問!!》第一至三季專案製作統籌。第59屆金鐘獎相關入圍作品製作團隊。</p></div>
-<div class="tl-row"><div class="tl-year">國際合製</div><h3>TaiwanPlus</h3><p>TaiwanPlus 國際合製《台灣好勁》，以及《Whirlwind Trip》第一、二季製作人。跨文化溝通與在台協拍，是我的日常工作。</p></div>
+<div class="tl-row"><div class="tl-year">國際合製</div><h3>公視國際合製・TaiwanPlus</h3><p>公共電視國際合製紀錄片專案執行：《蜂狂》Toxic Bees（2014）、《稻田裡的音符》The Island of 1000 Violins（2015，ARTE France 聯合製作）、《飛虎傳奇》The Flying Tigers（2014）、《戀戀我的家》（2013）。其後 TaiwanPlus 國際合製《台灣好勁》，以及《Whirlwind Trip》第一、二季製作人。跨文化溝通與在台協拍，是我的日常工作。</p></div>
 <div class="tl-row"><div class="tl-year">2021</div><h3>晏采創作有限公司成立</h3><p>以製作人為核心成立晏采創作，依專案組團隊，接紀實節目、品牌故事與國際協拍。</p></div>
 <div class="tl-row"><div class="tl-year">現在</div><h3>Solo Taiwan《100小店》</h3><p>原創企劃進行中：從台中出發，實地採訪台灣小店、職人與一人創業的故事。</p></div>
 </div>
