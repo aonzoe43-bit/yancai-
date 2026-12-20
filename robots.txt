@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.yancai.tw/sitemap.xml
+
+Sitemap: https://yancai.tw/sitemap.xml
