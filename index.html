@@ -272,7 +272,27 @@ dialog::backdrop{background:rgba(0,0,0,.82)}
   .logo-wrap .quad,#landing .en{animation:none;opacity:1}
   .still-grid img{transition:none}
 }
+
+/* Positioning + FAQ */
+.positioning{background:var(--bg2);border-block:1px solid var(--line)}
+.positioning h2{font-family:var(--serif);font-size:clamp(1.9rem,5vw,3rem);font-weight:900;line-height:1.4;margin:10px 0 0}
+.positioning .pos-en{font-size:clamp(1.15rem,3vw,1.5rem);margin-top:30px;padding-top:28px;border-top:1px solid var(--line)}
+.positioning .pos-zh{color:var(--muted);margin-top:6px}
+.pos-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px 52px;margin-top:44px}
+.pos-grid h3{font-family:var(--serif);font-size:1.2rem;font-weight:900;margin:0}
+.pos-grid p{color:var(--muted);margin:6px 0 0;font-size:15px}
+@media(max-width:640px){.pos-grid{grid-template-columns:1fr;gap:26px}}
+.faq-item{border-top:1px solid var(--line)}
+.faq-item:last-child{border-bottom:1px solid var(--line)}
+.faq-item summary{cursor:pointer;list-style:none;font-family:var(--serif);font-size:1.15rem;font-weight:700;
+  min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 4px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";color:var(--orange);font-family:var(--mono);font-size:1.3rem;flex:none}
+.faq-item[open] summary::after{content:"−"}
+.faq-item p{color:var(--muted);margin:0 4px 20px;max-width:52em;font-size:15.5px}
+.contact .make{font-family:var(--mono);color:var(--orange);font-size:13px;letter-spacing:.12em;margin-top:18px;text-transform:uppercase}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hant-TW", "url": "https://yancai.tw/#faq", "mainEntity": [{"@type": "Question", "name": "我會與誰合作？", "acceptedAnswer": {"@type": "Answer", "text": "每個專案皆由製作人魏嘉伶（Zoe Wei）親自對接與統籌，她有 25 年電視與紀實影像製作經驗。依據拍攝內容與製作需求，組建適合的導演、攝影、收音及後期製作團隊。專案合約、行政及發票事宜，皆由晏采創作有限公司負責。"}}, {"@type": "Question", "name": "可以提供哪些在地製作服務？", "acceptedAnswer": {"@type": "Answer", "text": "從前期題材研究、受訪者開發、場勘、拍攝許可協調，到在地團隊與器材安排、拍攝行程規劃及現場製作統籌，皆可依專案需求提供服務。 無論您需要單一 Local Producer、Fixer，或完整的台灣在地製作團隊，我們都能提供彈性的合作方式。"}}, {"@type": "Question", "name": "有哪些國際製作經驗？", "acceptedAnswer": {"@type": "Answer", "text": "近期國際合作實績包括馬來西亞 8TV 與 TaiwanPlus 合製的《臺灣好勁》在地協拍，以及 TaiwanPlus《Whirlwind Trip》第一、二季節目製作。"}}, {"@type": "Question", "name": "在台灣拍攝需要申請許可嗎？", "acceptedAnswer": {"@type": "Answer", "text": "依拍攝地點、內容及器材使用情況而定。我們可協助確認相關規範、聯繫場地管理單位，並協調所需的拍攝申請與前置作業。 建議於專案籌備初期提供拍攝計畫，以利安排合適的製作時程。"}}, {"@type": "Question", "name": "製作費用如何計算？", "acceptedAnswer": {"@type": "Answer", "text": "依據拍攝天數、地點、團隊規模、器材需求及服務範圍，提供專案報價。 初次來信時，歡迎提供專案類型、預計拍攝地點、時程、預算範圍及所需服務。我們將依據您的需求，提供適合的合作方案與報價明細。"}}, {"@type": "Question", "name": "可以協助台北以外的拍攝嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可依專案需求規劃台灣各地的拍攝，協調在地團隊、交通、場地及相關製作資源。"}}, {"@type": "Question", "name": "可以只委託部分製作服務嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。從場勘、受訪者聯繫、許可協調到現場統籌，都可以只委託其中一部分，依專案需求彈性組合。"}}, {"@type": "Question", "name": "可以使用英文進行專案溝通嗎？", "acceptedAnswer": {"@type": "Answer", "text": "我們提供英文書信及專案文件溝通，並可依專案需求安排雙語製作人員或口譯支援，確保跨國團隊在籌備及拍攝過程中順利合作。"}}]}</script>
 </head>
 <body class="locked">
 
@@ -455,10 +475,10 @@ dialog::backdrop{background:rgba(0,0,0,.82)}
 
       <div class="svc">
         <div class="n">04</div>
-        <div><h3>國際團隊在台協拍</h3><div class="tag">Taiwan Fixer · International</div></div>
+        <div><h3>國際團隊在台協拍</h3><div class="tag">Local Producer · Fixer · Production Services</div></div>
         <div class="body">
           <p>長期協助海外紀錄片、電視節目與品牌團隊在台灣落地拍攝——雙語溝通、在地研究、場勘到可靠班底調度，單一窗口全程負責。</p>
-          <div class="chips"><span>Local Producing &amp; Fixer</span><span>跨文化溝通與受訪者協調</span><span>在地攝影／收音／後期班底整合</span></div>
+          <div class="chips"><span>Local Producer</span><span>Fixer</span><span>Production Services</span><span>跨文化溝通與受訪者協調</span><span>在地攝影／收音／後期班底整合</span></div>
           <a class="enlink" href="https://yancai.tw/en" target="_blank" rel="noreferrer">View English Production Services in Taiwan ↗</a>
         </div>
       </div>
@@ -478,7 +498,7 @@ dialog::backdrop{background:rgba(0,0,0,.82)}
         </figure>
         <div>
           <p class="opener">我習慣先理解一個故事「為什麼值得被說」，再決定它適合用什麼影像形式抵達觀眾。</p>
-          <p>我是魏嘉伶（Zoe Wei）。1998 年踏入電視節目製作，25 年來走過台灣各地的山海、社區與產業現場，累積了電視系列、紀錄片、兒少節目與國際公共媒體合製的實戰歷練。2021 年正式成立「<strong>晏采創作有限公司</strong>」，以更精準彈性的「<strong>一人製作所</strong>」模式運作。</p>
+          <p>我是魏嘉伶（Zoe Wei）。1998 年踏入電視節目製作，25 年來走過台灣各地的山海、社區與產業現場，累積了電視系列、紀錄片、兒少節目與國際公共媒體合製的實戰歷練。2021 年正式成立「<strong>晏采創作有限公司</strong>」，以<strong>製作人主導的影像製作公司</strong>（Producer-led Production Company）模式運作，依專案組建適合的製作團隊。</p>
           <p>為什麼以個人主導、而非龐大的制式公司編制？因為每個故事都有自己獨特的體質。由我親自做前期田調與企劃對焦，再依題目特性調度合作多年的導演、攝影師、收音、剪輯與研究顧問，把每一分預算花在作品與現場上，也讓客戶從頭到尾只對接一位真正懂內容、負全責的製作人。</p>
           <div class="process">
             <div><div class="n">01</div><div class="t">需求對焦</div><div class="d">釐清目標、受眾與預算節奏</div></div>
@@ -509,13 +529,46 @@ dialog::backdrop{background:rgba(0,0,0,.82)}
     </div>
   </section>
 
+
+  <!-- Brand positioning -->
+  <section id="positioning" class="positioning">
+    <div class="wrap">
+      <div class="sec-head" style="margin-bottom:0"><div><div class="no">04 / BRAND POSITIONING · YAN CAI CREATION</div>
+      <h2>以製作人的思維，<br>完成每一個值得被說的故事。</h2></div></div>
+      <div class="pos-en">Producer-led Production Company</div>
+      <div class="pos-zh">製作人主導的專業影像製作公司</div>
+      <div class="pos-grid">
+        <div><h3>影像製作</h3><p>紀實、節目、品牌故事</p></div>
+        <div><h3>內容開發</h3><p>企劃、研究、製作顧問</p></div>
+        <div><h3>國際製作</h3><p>跨國合製、台灣在地協拍<br>Local Producer · Fixer · Production Services</p></div>
+        <div><h3>專案統籌</h3><p>團隊整合、製作管理</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="no">05 / FAQ</div><h2>常見合作問題</h2></div>
+      <p>Frequently Asked Questions</p></div>
+      <details class="faq-item" open><summary>我會與誰合作？</summary><p>每個專案皆由製作人魏嘉伶（Zoe Wei）親自對接與統籌，她有 25 年電視與紀實影像製作經驗。依據拍攝內容與製作需求，組建適合的導演、攝影、收音及後期製作團隊。專案合約、行政及發票事宜，皆由晏采創作有限公司負責。</p></details>
+<details class="faq-item"><summary>可以提供哪些在地製作服務？</summary><p>從前期題材研究、受訪者開發、場勘、拍攝許可協調，到在地團隊與器材安排、拍攝行程規劃及現場製作統籌，皆可依專案需求提供服務。</p><p>無論您需要單一 Local Producer、Fixer，或完整的台灣在地製作團隊，我們都能提供彈性的合作方式。</p></details>
+<details class="faq-item"><summary>有哪些國際製作經驗？</summary><p>近期國際合作實績包括馬來西亞 8TV 與 TaiwanPlus 合製的《臺灣好勁》在地協拍，以及 TaiwanPlus《Whirlwind Trip》第一、二季節目製作。</p></details>
+<details class="faq-item"><summary>在台灣拍攝需要申請許可嗎？</summary><p>依拍攝地點、內容及器材使用情況而定。我們可協助確認相關規範、聯繫場地管理單位，並協調所需的拍攝申請與前置作業。</p><p>建議於專案籌備初期提供拍攝計畫，以利安排合適的製作時程。</p></details>
+<details class="faq-item"><summary>製作費用如何計算？</summary><p>依據拍攝天數、地點、團隊規模、器材需求及服務範圍，提供專案報價。</p><p>初次來信時，歡迎提供專案類型、預計拍攝地點、時程、預算範圍及所需服務。我們將依據您的需求，提供適合的合作方案與報價明細。</p></details>
+<details class="faq-item"><summary>可以協助台北以外的拍攝嗎？</summary><p>可依專案需求規劃台灣各地的拍攝，協調在地團隊、交通、場地及相關製作資源。</p></details>
+<details class="faq-item"><summary>可以只委託部分製作服務嗎？</summary><p>可以。從場勘、受訪者聯繫、許可協調到現場統籌，都可以只委託其中一部分，依專案需求彈性組合。</p></details>
+<details class="faq-item"><summary>可以使用英文進行專案溝通嗎？</summary><p>我們提供英文書信及專案文件溝通，並可依專案需求安排雙語製作人員或口譯支援，確保跨國團隊在籌備及拍攝過程中順利合作。</p></details>
+    </div>
+  </section>
+
   <!-- Contact -->
   <section id="contact" class="contact">
     <div class="wrap contact-grid">
       <div>
-        <div class="no mono" style="color:var(--orange);font-size:12px">04 / DIRECT INQUIRY</div>
-        <h2>有一個故事，<br>想先和我聊聊嗎？</h2>
-        <p class="lead">無論您手邊已經有完整的企劃書，或只有一個剛萌芽的想法，都歡迎直接寫信給我。<strong>每一封來信都由我本人親自閱讀與回覆。</strong></p>
+        <div class="no mono" style="color:var(--orange);font-size:12px">06 / CONTACT</div>
+        <div class="make">Let's make it happen.</div><h2>下一個故事，<br>從台灣開始。</h2>
+        <p class="lead">正在規劃台灣的拍攝專案？無論您手邊已經有完整的企劃書，或只有一個剛萌芽的想法，都歡迎直接寫信給我。<strong>每一封來信都由我本人親自閱讀與回覆。</strong></p>
         <div class="btnrow">
           <a class="btn solid" href="mailto:yancaistudio@gmail.com">✉ yancaistudio@gmail.com</a>
           <button class="btn ghost" type="button" id="copyEmail">複製信箱</button>
